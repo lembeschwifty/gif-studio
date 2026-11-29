@@ -53,4 +53,8 @@ Scripts are plain JSON — save them, share them, import them (**↑ Import .jso
 - Logical scene resolution is 480×270; output scales to 480/640/800 px wide.
 - The GIF encoder quantizes to a fixed 16-color palette and compresses with hand-written variable-width LZW (verified round-trip against independent GIF decoders).
 - Rendering is chunked and yielded so the UI stays responsive on long demos.
-- One HTML file, no build step, no CDN, no telemetry. MIT licensed.
+- One HTML file, no build step, no CDN, no telemetry.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
